@@ -1,0 +1,53 @@
+================================================
+Football Manager 26 - Custom Camera Mod v1.0.0
+================================================
+
+QUICK INSTALLATION:
+==================
+
+1. Make sure BepInEx is installed in your FM26 folder
+   (If not, see INSTALLATION.md for full instructions)
+
+2. Copy ArthurRayPovMod.dll to:
+   <FM26 Installation>/BepInEx/plugins/
+
+3. Launch Football Manager 26
+
+4. Start a match and press F5, F6, or F7!
+
+
+CONTROLS:
+=========
+
+F5 - Manager POV Camera
+   - Hold Right Mouse Button or Press L to look around
+
+F6 - Free Walk Camera
+   - WASD to move
+   - Mouse to look around
+   - Left Shift to sprint
+
+F7 - Drone Camera
+   - WASD to move horizontally
+   - E to fly up, Q to fly down
+   - Mouse to look around
+   - Left Shift to sprint
+
+F1 - Return to normal camera
++/= - Increase mouse sensitivity
+-   - Decrease mouse sensitivity
+
+
+NEED HELP?
+==========
+
+See INSTALLATION.md for detailed setup instructions
+See README.md for full documentation
+
+Report issues: https://github.com/[your-username]/FM26-Camera-Mod/issues
+
+
+================================================
+Credits: GerKo & Brululul
+Framework: BepInEx
+================================================
