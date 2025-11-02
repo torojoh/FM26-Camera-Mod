@@ -138,5 +138,6 @@ This is an unofficial mod and is not affiliated with or endorsed by Sports Inter
 ---
 
 **Version**: 1.0.0
-**Last Updated**: January 2025
+**Last Updated**: 02.11.2025
 **Compatible With**: Football Manager 26
+
